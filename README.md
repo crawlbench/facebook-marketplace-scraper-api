@@ -2,7 +2,7 @@
 
 Short Python and Node examples that search Facebook Marketplace, read listings, check what sold and compare prices, plus a Google Sheet and an n8n workflow. For developers. No Facebook login, no browser, no proxies.
 
-![The search example saves nine listings to a CSV file for one credit](docs/terminal.png)
+![The search example saves 14 listings to a CSV file for one credit](docs/terminal.png)
 
 ## Which one do I need?
 
